@@ -1,5 +1,9 @@
 # u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b
 
+[![make.fun](https://make.fun/badge/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b.svg)](https://make.fun/c/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b)
+[![make.fun rank](https://make.fun/badge/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b/amber-marten-53/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b/rank.svg)](https://make.fun/c/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b)
+[![make.fun reward](https://make.fun/badge/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b/amber-marten-53/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b/reward.svg)](https://make.fun/c/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b)
+
 **Task:** The End Is Nigh: Funniest Doomsday Prediction — One line naming the day world ends with short funny reason.
 
 **Entry:** "October 3, 2026 — The group chat 'Family' finally agrees on a restaurant. Reality collapses from the paradox."
